@@ -1,6 +1,6 @@
 # Made on Feb 7, 2026
 # v1 remake after 2.5 years
-# Python 3.10
+# Python 3.12
 # Press Space to start, press and hold Q to interrupt
 
 import pyautogui as pg
@@ -51,3 +51,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
